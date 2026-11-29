@@ -68,10 +68,13 @@ public class TripComAffiliate {
         return random.nextDouble() < Config.AFFILIATE_BANNER_RATIO;
     }
 
-    /** A live Trip.com campaign when the feed has valid ones, otherwise a static fallback promo. */
+    /**
+     * Half the time a live Trip.com campaign (when the feed has valid ones), otherwise a built-in
+     * flight / hotel promo, so users often land directly on a bookable route or hotel list.
+     */
     public static Promo randomPromo(Context context) {
         List<Promo> live = TripPromoFeed.activeCampaigns(context);
-        List<Promo> pool = live.isEmpty() ? PROMOS : live;
+        List<Promo> pool = (live.isEmpty() || random.nextBoolean()) ? PROMOS : live;
         return pool.get(random.nextInt(pool.size()));
     }
 
