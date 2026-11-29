@@ -12,6 +12,11 @@
             android:title="@string/basic_grade_text">
         </item>
         <item
+            android:id="@+id/sidebar_item_placement"
+            android:icon="@drawable/ic_placement"
+            android:title="@string/placement_text">
+        </item>
+        <item
             android:id="@+id/sidebar_item_unify"
             android:icon="@drawable/ic_unify"
             android:title="@string/unify_grade_text">

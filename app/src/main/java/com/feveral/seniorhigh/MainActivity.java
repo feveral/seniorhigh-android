@@ -40,6 +40,7 @@ import com.feveral.seniorhigh.basic.BasicFragment;
 import com.feveral.seniorhigh.designated.DesignatedFragment;
 import com.feveral.seniorhigh.designated.DesignatedSearchActivity;
 import com.feveral.seniorhigh.favorite.FavoriteFragment;
+import com.feveral.seniorhigh.placement.PlacementFragment;
 import com.feveral.seniorhigh.response.ResponseFragment;
 import com.feveral.seniorhigh.unify.UnifyFragment;
 
@@ -55,6 +56,7 @@ public class MainActivity extends AppCompatActivity {
     private UnifyFragment unifyFragment = new UnifyFragment();
     private ResponseFragment responseFragment = new ResponseFragment();
     private FavoriteFragment favoriteFragment= new FavoriteFragment();
+    private PlacementFragment placementFragment = new PlacementFragment();
     private WidgetSettingFragment widgetSettingFragment = new WidgetSettingFragment();
 
     @Override
@@ -101,6 +103,8 @@ public class MainActivity extends AppCompatActivity {
                     switchFragment("DesignatedFragment");
                 } else if (itemId == R.id.sidebar_item_basic) {
                     switchFragment("BasicFragment");
+                } else if (itemId == R.id.sidebar_item_placement) {
+                    switchFragment("PlacementFragment");
                 } else if (itemId == R.id.sidebar_item_unify) {
                     switchFragment("UnifyFragment");
                 } else if (itemId == R.id.sidebar_item_response) {
@@ -132,6 +136,11 @@ public class MainActivity extends AppCompatActivity {
                 sideBar.setItemIconTintList(getResources().getColorStateList(R.color.sidebar_unify_color));
                 sideBar.setItemTextColor(getResources().getColorStateList(R.color.sidebar_unify_color));
                 changeFragment(unifyFragment);
+                break;
+            case "PlacementFragment":
+                sideBar.setItemIconTintList(getResources().getColorStateList(R.color.sidebar_response_color));
+                sideBar.setItemTextColor(getResources().getColorStateList(R.color.sidebar_response_color));
+                changeFragment(placementFragment);
                 break;
             case "ResponseFragment":
                 sideBar.setItemIconTintList(getResources().getColorStateList(R.color.sidebar_response_color));

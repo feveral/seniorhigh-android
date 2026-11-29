@@ -7,6 +7,7 @@
     <string name="designated_grade_text">分科分數</string>
     <string name="basic_grade_text">學測分數</string>
     <string name="unify_grade_text">統測分數</string>
+    <string name="placement_text">落點分析</string>
     <string name="response_text">意見回饋</string>
     <string name="favorite_text">我的最愛</string>
     <string name="count_down_text">倒數計時</string>
