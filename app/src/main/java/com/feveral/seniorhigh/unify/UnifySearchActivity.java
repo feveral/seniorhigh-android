@@ -46,7 +46,7 @@ public class UnifySearchActivity extends AppCompatActivity {
         setSchoolRecyclerView();
         UIUtility.adjustToolbarWindowInsets(_toolbar, getTheme(), getResources());
         UIUtility.applyLightSystemBars(getWindow());
-        AdUtility.loadAd(findViewById(R.id.adView));
+        AdUtility.loadBanner(findViewById(R.id.adView), "unify_search");
     }
 
     private void setToolBar(){

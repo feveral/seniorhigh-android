@@ -41,7 +41,7 @@ public class DesignatedSearchActivity extends AppCompatActivity {
         setSearchTextField();
         UIUtility.adjustToolbarWindowInsets(_toolbar, getTheme(), getResources());
         UIUtility.applyLightSystemBars(getWindow());
-        AdUtility.loadAd(findViewById(R.id.adView));
+        AdUtility.loadBanner(findViewById(R.id.adView), "designated_search");
     }
 
     public void setToolBar() {

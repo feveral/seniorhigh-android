@@ -12,7 +12,6 @@ import com.feveral.seniorhigh.database.GradeDatabase;
 import com.feveral.seniorhigh.database.UserDatabase;
 import com.feveral.seniorhigh.unify.UnifySearchActivity;
 import com.feveral.seniorhigh.utility.AdUtility;
-import com.feveral.seniorhigh.utility.DelayUtility;
 import com.feveral.seniorhigh.utility.UIUtility;
 import com.feveral.seniorhigh.widget.WidgetSettingFragment;
 import com.google.android.material.navigation.NavigationView;
@@ -71,7 +70,7 @@ public class MainActivity extends AppCompatActivity {
         switchFragment("DesignatedFragment");
         AdUtility.setTestDeviceIds();
         AdUtility.initialize(getBaseContext());
-        DelayUtility.delay(5, () -> AdUtility.loadAd(findViewById(R.id.adView)));
+        AdUtility.loadBanner(findViewById(R.id.adView), "main", 5);
         UIUtility.adjustToolbarWindowInsets(toolbar, getTheme(), getResources());
         UIUtility.applyLightSystemBars(getWindow());
         UIUtility.adjustBottomWindowInsets(findViewById(R.id.main_content));

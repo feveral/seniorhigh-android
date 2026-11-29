@@ -6,6 +6,20 @@ package com.feveral.seniorhigh;
 
 public class Config {
 
+    // Hybrid banner: probability (0.0 ~ 1.0) that a banner slot shows a Trip.com
+    // affiliate promo instead of AdMob. Raise toward 1.0 to phase AdMob out.
+    public static final double AFFILIATE_BANNER_RATIO = 0.5;
+
+    // Trip.com affiliate tracking params (seniorhigh SID).
+    public static final String TRIPCOM_ALLIANCE_ID = "8077147";
+    public static final String TRIPCOM_SID = "337271999";
+    public static final String TRIPCOM_SUB3 = "D21678421";
+
+    // Live Trip.com campaigns (see seniorhigh-web/TRIP_PROMOS.md). A feed whose updatedAt is
+    // older than this is ignored and the static promos are shown instead.
+    public static final String TRIP_PROMOS_URL = "https://seniorhigh.memery.app/trip-promos.json";
+    public static final int TRIP_PROMOS_MAX_AGE_DAYS = 45;
+
     public static final String TABLE_NAME_DESIGNATED = "Designated";
     public static final String TABLE_NAME_BASIC = "Basic";
     public static final String TABLE_NAME_UNIFY = "Unify";
