@@ -8,7 +8,7 @@ public class Config {
 
     // Hybrid banner: probability (0.0 ~ 1.0) that a banner slot shows a Trip.com
     // affiliate promo instead of AdMob. Raise toward 1.0 to phase AdMob out.
-    public static final double AFFILIATE_BANNER_RATIO = 0.5;
+    public static final double AFFILIATE_BANNER_RATIO = 1.0;
 
     // Trip.com affiliate tracking params (seniorhigh SID).
     public static final String TRIPCOM_ALLIANCE_ID = "8077147";
